@@ -1,0 +1,63 @@
+MOHAMED ABU BASITH
+Software Engineer
+  abubasith86@gmail.com
+✉
+  +91 9585909514
+📞
+  Perungudi, Chennai
+📍
+P R O F E S S I O N A L  S U M M A R Y
+Results-driven Software Engineer and MBA graduate with 4+ years of experience in building Android, Flutter, and React Native applications. 
+Since January 2025, actively leading and contributing to Generative AI and Conversational AI projects, including document verification using 
+Gen AI, an enterprise-grade knowledge base platform, and an intelligent voice and text agent system. Adept at managing cross-functional 
+projects with precision and delivering scalable, production-ready solutions.
+T E C H N I C A L  S K I L L S
+▪  Android Development
+▪  Generative AI / LLM
+▪  Flutter
+▪  Conversational AI Agents
+▪  React Native
+▪  Knowledge Base Systems
+▪  Node.js
+▪  MCP (Model Context Protocol)
+▪  Firebase
+▪  Kubeflow
+▪  Git
+▪  Gen AI (Document Verification)
+▪  Android Studio
+▪  Figma
+▪  Visual Studio Code
+▪  JavaScript & TypeScript (TSX)
+▪  Jira
+P R O F E S S I O N A L  E X P E R I E N C E
+Software Engineer  |  Grootan Technologies Pvt Ltd
+Jan 2022 – Present
+1st Floor 87, Bhaggyam Yukti, Industrial Estate, Perungudi, Chennai, Tamil Nadu 600096
+• Designed, developed, and maintained Android and Flutter applications across multiple client projects.
+• Integrated Android functionalities into a React Native wrapper SDK for cross-platform compatibility.
+• Contributed to React Native, Hybrid, and Flutter application development in 2024, delivering cross-platform solutions for diverse 
+clients.
+• Transitioned to AI/Gen AI engineering from Jan 2025 and built a POC for Document Verification using Generative AI for a Saudi-based 
+client.
+• Leading a Conversational AI project featuring a Voice + Text agent with Knowledge Base integration, External MCP connections, and 
+Database connectivity.
+• Currently architecting an enterprise-level Knowledge Base platform leveraging Kubeflow for scalable AI pipeline management.
+Software Engineer – Intern  |  Grootan Technologies Pvt Ltd
+Jul 2021 – Dec 2021
+1st Floor 87, Bhaggyam Yukti, Industrial Estate, Perungudi, Chennai, Tamil Nadu 600096
+• Designed and developed applications for mobile phones and tablets.
+• Worked with backend APIs and database response servers to integrate server-side logic.
+• Built applications with Firebase Authentication and Firebase Real-time Database.
+E D U C A T I O N
+Bachelor of Computer Application (BCA)
+2017 – 2020
+Jamal Mohamed College, Tiruchirappalli
+First Class  |  Roll No.: 17US9753
+Master of Business Administration (MBA) – Marketing Management
+2022 – 2024
+Alagappa University, Karaikudi
+First Class – December 2023  |  Reg. No.: 2022013600080
+C E R T I F I C A T I O N
+Ethical Hacking
+I N T E R E S T S  &  H O B B I E S
+Playing Badminton
